@@ -429,7 +429,7 @@ while True :
                                         kahesh.append(main_list[x][1])
                                         kahesh.append(main_list[x][2])
                                         kahesh.append(main_list[x][3])
-                                        kahesh.append(up_num)
+                                        kahesh.append(low_num)
                                         kahesh.append(main_list[x][5])
                                         kahesh.append(main_list[x][6])
 
